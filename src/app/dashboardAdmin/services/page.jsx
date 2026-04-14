@@ -41,4 +41,4 @@ async function ServicesAdmin() {
 }
 
 export default ServicesAdmin;
-export const revalidate = 3;
+export const revalidate = 300;
